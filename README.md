@@ -11,7 +11,7 @@ I build scalable business applications, learning management systems, ERP/POS pla
 ## 👨‍💻 About Me
 
 - 3+ years of full-stack software development experience
-- Backend specialist with experience in PHP, Laravel, Yii, Symfony, Node.js, and FastAPI
+- Backend specialist with experience in PHP, Laravel, Yii, Symfony, Node.js, .NET and FastAPI
 - Frontend experience with React, Next.js, Vue.js, Inertia.js, Tailwind CSS, and HTMX
 - Mobile application development using React Capacitor, Flutter, and Dart
 - Experienced in PostgreSQL, MySQL, SQLite, MongoDB, Redis, and Memcached
